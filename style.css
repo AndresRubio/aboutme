@@ -300,7 +300,6 @@ footer p { margin: 0; }
   main { padding: 3rem 1.25rem 4rem; }
   h1 { font-size: 1.75rem; }
   .lead { font-size: 1rem; }
-  .masthead { margin-bottom: 3rem; }
   .links { gap: 0.4rem 1.1rem; }
   .timeline li { flex-direction: column; gap: 0.1rem; }
   .year { flex: none; }
@@ -308,7 +307,7 @@ footer p { margin: 0; }
   .skills dt { padding-top: 0.6rem; }
   .skills dt:first-child { padding-top: 0; }
   .project { padding: 1.1rem 1.1rem 0.9rem; }
-  .masthead { flex-direction: column-reverse; gap: 1.5rem; }
+  .masthead { flex-direction: column-reverse; gap: 1.5rem; margin-bottom: 3rem; }
   .portrait { width: 116px; margin-top: 0; }
 }
 

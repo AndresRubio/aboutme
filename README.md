@@ -8,7 +8,8 @@ My CV, as a static page. Live at **https://andresrubio.github.io/aboutme/**
 | --- | --- |
 | `index.html` | The whole CV. Content lives in the markup — edit it here. |
 | `style.css` | Single stylesheet. Light/dark via `prefers-color-scheme`, plus a print stylesheet. |
-| `.github/workflows/deploy.yml` | Publishes to GitHub Pages on every push to `main`. |
+| `scripts/check.sh` | Checks HTML, local links, anchors and the JSON-LD. Needs `python3` 3.9+. |
+| `.github/workflows/deploy.yml` | Runs the check, then publishes to GitHub Pages on every push to `main`. |
 | `.nojekyll` | Stops GitHub running Jekyll over the files. |
 
 No build step, no dependencies. Open `index.html` in a browser to preview.
